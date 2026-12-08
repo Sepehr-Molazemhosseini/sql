@@ -58,7 +58,7 @@ The store wants to keep customer addresses. Propose two architectures for the CU
 
 ```
 Your answer...
-```
+For type1 (overwriting the existing address with a new one) the relationship between the CUSTOMER and CUSTOMER_ADDRESS is one to one and each customer_id value is UNIQUE in customer_id column in CUSTOMER_ADDRESS table. For type 2 approach, the relationship between the CUSTOMER and CUSTOMER_ADDRESS is one to many. For type1 approach, the columns for CUSTOMER_ADDRESS table can be address_id, customer_id (UNIQUE), street_address, city, postal_code. For type 2, two new columns can be added as valid_to and valid_from that show which address is the customer's current address.
 
 ***
 
